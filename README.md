@@ -6,7 +6,6 @@ Fibo Vortex Spiral Space (FVS) Field Theory — a formal geometric framework tha
 - Affiliation: Independent Researcher, Buriram, Thailand
 - Email: synthesis496@gmail.com
 - ORCID: https://orcid.org/0009-0003-4295-7521
-- Citation: Bunloed, C. (2026). FVSF_THEORY: The Fibonacci Time Fractal Self-Similarity & Invariance (Version v1.1.1.8) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23764743
 
 ---
 
