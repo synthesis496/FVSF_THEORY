@@ -2,11 +2,6 @@
 
 Fibo Vortex Spiral Space (FVS) Field Theory — a formal geometric framework that seeks to derive selected Standard Model and cosmological quantities from a compact structural set built around the golden ratio and lattice symmetries.
 
-- Author: Chutiphong Bunloed
-- Affiliation: Independent Researcher, Buriram, Thailand
-- Email: synthesis496@gmail.com
-- ORCID: https://orcid.org/0009-0003-4295-7521
-
 ---
 
 ## Overview
